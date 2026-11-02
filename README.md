@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| v5.0.1 | [`v5.0.1`](https://github.com/chainguard-actions/qoomon-actions--context/tree/v5.0.1) | [`e12e182`](https://github.com/qoomon/actions--context/commit/e12e182be797e3476990faf801dd1b87f107f91c) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| v5.0.1 | [`v5.0.1`](https://github.com/chainguard-actions/qoomon-actions--context/tree/v5.0.1) | [`e12e182`](https://github.com/qoomon/actions--context/commit/e12e182be797e3476990faf801dd1b87f107f91c) | [`HARDENING.md`](https://github.com/chainguard-actions/qoomon-actions--context/blob/v5.0.1/HARDENING.md) |
 
 ## Privacy
 
